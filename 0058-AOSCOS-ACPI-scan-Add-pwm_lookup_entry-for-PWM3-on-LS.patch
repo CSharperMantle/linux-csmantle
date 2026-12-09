@@ -104,10 +104,10 @@ index 0000000000000000000000000000000000000000..5363747cd3a7f0f6c598c1faba2fa170
 +	acpi_scan_add_handler(&ls7a_pwm_handler);
 +}
 diff --git a/drivers/acpi/scan.c b/drivers/acpi/scan.c
-index e8189849eaa6055d9faca4a3651075eafd7a441c..c8b4008934cd56e70e87a6ae80ded2d05e01597c 100644
+index ba2f03854591fa57e05b51a850fc11ba5b956a1d..b0d3de940b19914ff7b548c6060dbfb18e4c8069 100644
 --- a/drivers/acpi/scan.c
 +++ b/drivers/acpi/scan.c
-@@ -2843,6 +2843,7 @@ void __init acpi_scan_init(void)
+@@ -2911,6 +2911,7 @@ void __init acpi_scan_init(void)
  	acpi_pnp_init();
  	acpi_power_resources_init();
  	acpi_init_lpit();

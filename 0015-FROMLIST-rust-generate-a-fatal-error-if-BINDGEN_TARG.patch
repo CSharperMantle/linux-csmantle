@@ -42,7 +42,7 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  1 file changed, 6 insertions(+)
 
 diff --git a/rust/Makefile b/rust/Makefile
-index bf265ddfd725d5e0a44e05b4286c615cd0a99ed1..dbc94c114d5b39c23467b4ea723891f037a340c2 100644
+index ad1432dd58a07b9b86f3eaabbaa58fb3f9547ae4..121d97782f60a053fee7cb310d7544007389174c 100644
 --- a/rust/Makefile
 +++ b/rust/Makefile
 @@ -460,6 +460,12 @@ bindgen_skip_c_flags := -mno-fp-ret-in-387 -mpreferred-stack-boundary=% \

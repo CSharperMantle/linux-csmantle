@@ -36,10 +36,10 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  create mode 100644 scripts/Makefile.rust
 
 diff --git a/Makefile b/Makefile
-index f8fd41f2f202f09b481b8e9bead7e61e802a26cd..117069703280b4127acf6f49fcc134777181ee04 100644
+index b144c11ffa06b9fb7d161d2895db8bf8561c69ef..24a678fa90e1613dd5d06b124c69ffaa1a8debd2 100644
 --- a/Makefile
 +++ b/Makefile
-@@ -743,9 +743,10 @@ ifneq ($(findstring clang,$(CC_VERSION_TEXT)),)
+@@ -744,9 +744,10 @@ ifneq ($(findstring clang,$(CC_VERSION_TEXT)),)
  include $(srctree)/scripts/Makefile.clang
  endif
  
@@ -52,7 +52,7 @@ index f8fd41f2f202f09b481b8e9bead7e61e802a26cd..117069703280b4127acf6f49fcc13477
  endif
  
 diff --git a/rust/Makefile b/rust/Makefile
-index 3879411d7bb975018d66eb9379c4a282013dc36b..bf265ddfd725d5e0a44e05b4286c615cd0a99ed1 100644
+index 0d055a3352c5434a778c3ba1cfdb5bc5a0bc537e..ad1432dd58a07b9b86f3eaabbaa58fb3f9547ae4 100644
 --- a/rust/Makefile
 +++ b/rust/Makefile
 @@ -460,24 +460,6 @@ bindgen_skip_c_flags := -mno-fp-ret-in-387 -mpreferred-stack-boundary=% \
