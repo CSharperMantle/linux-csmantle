@@ -47,10 +47,10 @@ index 95ac34a34bd5b18c2464c8a1d38f15512f70d403..0683237b100a8e4af990d13f9ce60ede
  
  	if (!locked)
 diff --git a/include/linux/pci.h b/include/linux/pci.h
-index 97a1096d5a8acb49499090a5aebe75d4b9ca06b7..525c9f7088499f54ea708d08c9ef925b5c5d8530 100644
+index 678f7c2eb151b1754a905bdca062303a0f6445dc..c4a1fafa38dcc59a225838dead24fe7393da77de 100644
 --- a/include/linux/pci.h
 +++ b/include/linux/pci.h
-@@ -515,6 +515,7 @@ struct pci_dev {
+@@ -517,6 +517,7 @@ struct pci_dev {
  	unsigned int	rom_bar_overlap:1;	/* ROM BAR disable broken */
  	unsigned int	rom_attr_enabled:1;	/* Display of ROM attribute enabled? */
  	unsigned int	non_mappable_bars:1;	/* BARs can't be mapped by CPU or peers */

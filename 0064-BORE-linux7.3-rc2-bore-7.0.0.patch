@@ -211,7 +211,7 @@ index 25a68e1a960529dbeb2dd3f966d81a21f8fe1399..fc0e9d168b5878c7a5fde5604cc4a9b0
  	}
  	list_del_rcu(&p->thread_node);
 diff --git a/kernel/fork.c b/kernel/fork.c
-index a3fc98f086ab1fba7ae7d29cd4d40e6f59c3d98b..8a4185bff8e8351d0f7279497b606b0cfac350b9 100644
+index 0303015f76070d720630ee9c037deb701c407463..975e6565c2308d3d1cf51677f19c5f5c6e6b6e71 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
 @@ -120,6 +120,10 @@
@@ -225,7 +225,7 @@ index a3fc98f086ab1fba7ae7d29cd4d40e6f59c3d98b..8a4185bff8e8351d0f7279497b606b0c
  #include <trace/events/sched.h>
  
  #define CREATE_TRACE_POINTS
-@@ -2485,6 +2489,11 @@ __latent_entropy struct task_struct *copy_process(
+@@ -2476,6 +2480,11 @@ __latent_entropy struct task_struct *copy_process(
  	p->start_time = ktime_get_ns();
  	p->start_boottime = ktime_get_boottime_ns();
  
@@ -237,7 +237,7 @@ index a3fc98f086ab1fba7ae7d29cd4d40e6f59c3d98b..8a4185bff8e8351d0f7279497b606b0c
  	/*
  	 * Make it visible to the rest of the system, but dont wake it up yet.
  	 * Need tasklist lock for parent etc handling!
-@@ -2576,7 +2585,11 @@ __latent_entropy struct task_struct *copy_process(
+@@ -2567,7 +2576,11 @@ __latent_entropy struct task_struct *copy_process(
  							 p->real_parent->signal->is_child_subreaper;
  			if (clone_flags & CLONE_AUTOREAP)
  				p->signal->autoreap = 1;

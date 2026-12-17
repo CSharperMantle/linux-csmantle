@@ -23,10 +23,10 @@ Signed-off-by: Mingcong Bai <jeffbai@aosc.io>
  2 files changed, 6 insertions(+), 4 deletions(-)
 
 diff --git a/drivers/pci/probe.c b/drivers/pci/probe.c
-index 46121c22b26b2a43964f20e6a572e45f761c89e0..9666be695dca86acc387b5686289f40b0a910de8 100644
+index a29fc454eeca45c99af0d1e821fecb8b6847a8c5..022bc289d0d227dc7b98be16877d86d2b2eca5a4 100644
 --- a/drivers/pci/probe.c
 +++ b/drivers/pci/probe.c
-@@ -2891,7 +2891,7 @@ int pci_scan_slot(struct pci_bus *bus, int devfn)
+@@ -2892,7 +2892,7 @@ int pci_scan_slot(struct pci_bus *bus, int devfn)
  			 * a hypervisor that passes through individual PCI
  			 * functions.
  			 */

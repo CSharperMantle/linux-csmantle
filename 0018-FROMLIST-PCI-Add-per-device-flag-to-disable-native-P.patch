@@ -39,7 +39,7 @@ index 32fc623dd41087c7f92552117499359fae4c73d8..a8f92c37f28c019daeb6af812ca39861
  	int status;
  
 diff --git a/include/linux/pci.h b/include/linux/pci.h
-index 525c9f7088499f54ea708d08c9ef925b5c5d8530..1bb64c0d24d58f2e01273b6b68d93ad3f5d80517 100644
+index c4a1fafa38dcc59a225838dead24fe7393da77de..41dde52b863b12fb330f8658dda820522fda49a3 100644
 --- a/include/linux/pci.h
 +++ b/include/linux/pci.h
 @@ -266,6 +266,8 @@ enum pci_dev_flags {

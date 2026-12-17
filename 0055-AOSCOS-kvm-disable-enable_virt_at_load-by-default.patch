@@ -36,10 +36,10 @@ Signed-off-by: Mingcong Bai <jeffbai@aosc.io>
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/virt/kvm/kvm_main.c b/virt/kvm/kvm_main.c
-index 6bd1c427fc03a5996b8bed76f4296c15bd1da6bd..fe4712c78667c0190ff015cfb9b96ca657dfdc84 100644
+index ac4f26bbe4ea67453c538776662bf47781f8b5fa..7740abe80d01b17ec0921f2558f687daa4a3babc 100644
 --- a/virt/kvm/kvm_main.c
 +++ b/virt/kvm/kvm_main.c
-@@ -5626,7 +5626,7 @@ static struct miscdevice kvm_dev = {
+@@ -5643,7 +5643,7 @@ static struct miscdevice kvm_dev = {
  };
  
  #ifdef CONFIG_KVM_GENERIC_HARDWARE_ENABLING
