@@ -19,10 +19,10 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  3 files changed, 10 insertions(+), 1 deletion(-)
 
 diff --git a/drivers/gpu/drm/ttm/ttm_bo_util.c b/drivers/gpu/drm/ttm/ttm_bo_util.c
-index f9458a4d5a09df5925d814d4f4a1c68bb814742a..8352e18b5582c03926a6acd323d2f09a19f48f1a 100644
+index 7f3459db596ad0784a8dedb16f041caec756d978..878496a2cda95be73242107c437d51d881fcd398 100644
 --- a/drivers/gpu/drm/ttm/ttm_bo_util.c
 +++ b/drivers/gpu/drm/ttm/ttm_bo_util.c
-@@ -307,6 +307,10 @@ pgprot_t ttm_io_prot(struct ttm_buffer_object *bo, struct ttm_resource *res,
+@@ -327,6 +327,10 @@ pgprot_t ttm_io_prot(struct ttm_buffer_object *bo, struct ttm_resource *res,
  		caching = res->bus.caching;
  	}
  

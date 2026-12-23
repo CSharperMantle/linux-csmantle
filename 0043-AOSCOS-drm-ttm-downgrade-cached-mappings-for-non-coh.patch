@@ -20,10 +20,10 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  2 files changed, 8 insertions(+), 2 deletions(-)
 
 diff --git a/drivers/gpu/drm/ttm/ttm_bo_util.c b/drivers/gpu/drm/ttm/ttm_bo_util.c
-index 8352e18b5582c03926a6acd323d2f09a19f48f1a..6027be75807804f9655e524fb58680627236ad1f 100644
+index 878496a2cda95be73242107c437d51d881fcd398..7aec48eafbcdd25d273999fd716f7b43950d10f7 100644
 --- a/drivers/gpu/drm/ttm/ttm_bo_util.c
 +++ b/drivers/gpu/drm/ttm/ttm_bo_util.c
-@@ -365,6 +365,7 @@ static int ttm_bo_kmap_ttm(struct ttm_buffer_object *bo,
+@@ -385,6 +385,7 @@ static int ttm_bo_kmap_ttm(struct ttm_buffer_object *bo,
  		return -EINVAL;
  
  	if (num_pages == 1 && ttm->caching == ttm_cached &&

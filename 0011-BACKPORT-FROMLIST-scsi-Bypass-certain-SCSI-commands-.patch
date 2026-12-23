@@ -127,7 +127,7 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  1 file changed, 12 insertions(+)
 
 diff --git a/drivers/scsi/scsi_lib.c b/drivers/scsi/scsi_lib.c
-index 4901b2dff6538904971f27b7c96facc6e7103355..7cfd665cbcc9a97223c085b3f0cf34d0d521548a 100644
+index 6c9231ff8e7d79f14c0e5c03ac68433fab6a46e1..372e08708c9606ae1df0485340fca93bf7eff499 100644
 --- a/drivers/scsi/scsi_lib.c
 +++ b/drivers/scsi/scsi_lib.c
 @@ -1615,6 +1615,7 @@ static void scsi_complete(struct request *rq)
