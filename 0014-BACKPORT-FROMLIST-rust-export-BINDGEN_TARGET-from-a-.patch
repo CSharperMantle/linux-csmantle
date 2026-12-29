@@ -36,10 +36,10 @@ Signed-off-by: Kexy Biscuit <kexybiscuit@aosc.io>
  create mode 100644 scripts/Makefile.rust
 
 diff --git a/Makefile b/Makefile
-index 8f5263c2f3b904611c624eab4ac2390bbf8a4811..7f96e4b3d1d7f9df2a3063255a585c87cd1591f0 100644
+index 591a6ccf28ddf823e0e510fdf1271cc944e37a2a..c624630a0a60a7e7529847828c76620bb62598ec 100644
 --- a/Makefile
 +++ b/Makefile
-@@ -744,9 +744,10 @@ ifneq ($(findstring clang,$(CC_VERSION_TEXT)),)
+@@ -747,9 +747,10 @@ ifneq ($(findstring clang,$(CC_VERSION_TEXT)),)
  include $(srctree)/scripts/Makefile.clang
  endif
  

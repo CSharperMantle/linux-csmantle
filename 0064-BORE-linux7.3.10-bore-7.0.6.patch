@@ -212,7 +212,7 @@ index 25a68e1a960529dbeb2dd3f966d81a21f8fe1399..fc0e9d168b5878c7a5fde5604cc4a9b0
  	}
  	list_del_rcu(&p->thread_node);
 diff --git a/kernel/fork.c b/kernel/fork.c
-index 056b209de7409aad2c19196206c68c5a2f7ef419..0b332d32b524b74ea78380145b47364b70196b1b 100644
+index 3f548b8e1aac309a7127838d891a592c49dfb858..56f49136c20619670c83bb17df934218f0feaeb1 100644
 --- a/kernel/fork.c
 +++ b/kernel/fork.c
 @@ -120,6 +120,10 @@
@@ -1411,10 +1411,10 @@ index f13a546a1f9a7add6dc9790e4a8574fbdccf5c27..194a7828253e30856bc91db216a87e00
  	set_task_max_allowed_capacity(p);
  
 diff --git a/kernel/sched/sched.h b/kernel/sched/sched.h
-index b86d734705ff74c2e47e6a9e6c97563abb37935c..3a6f9a19924f897711ca773269783269aac3d03d 100644
+index 4bce1872472dfdb37b015a694435bf94e1fa557e..5244fa0b1e31b2aff925ca629952e994669bd3b2 100644
 --- a/kernel/sched/sched.h
 +++ b/kernel/sched/sched.h
-@@ -2346,7 +2346,11 @@ extern int group_balance_cpu(struct sched_group *sg);
+@@ -2347,7 +2347,11 @@ extern int group_balance_cpu(struct sched_group *sg);
  extern void update_sched_domain_debugfs(void);
  extern void dirty_sched_domain_sysctl(int cpu);
  
@@ -1426,7 +1426,7 @@ index b86d734705ff74c2e47e6a9e6c97563abb37935c..3a6f9a19924f897711ca773269783269
  
  static inline const struct cpumask *task_user_cpus(struct task_struct *p)
  {
-@@ -3195,7 +3199,12 @@ static inline void attach_one_task(struct rq *rq, struct task_struct *p)
+@@ -3196,7 +3200,12 @@ static inline void attach_one_task(struct rq *rq, struct task_struct *p)
  extern __read_mostly unsigned int sysctl_sched_nr_migrate;
  extern __read_mostly unsigned int sysctl_sched_migration_cost;
  
